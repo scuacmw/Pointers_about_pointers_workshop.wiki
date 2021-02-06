@@ -7,3 +7,4 @@ Here you will find more information, as well as helpful tools to guide you throu
 [Check out the solutions here!](https://github.com/scuacmw/Pointers_about_pointers_workshop)
 
 If you have any questions please email, acmw.scugirls@gmail.com. 
+
